@@ -1,10 +1,12 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import ToDoList from "./components/ToDoList";
 
 export default function App()
 {
   const [typedText,setInputText]=useState("");
-  const [input,setInput]=useState([]);
+  
+
+    const [input,setInput] = useState([])
 
 
 

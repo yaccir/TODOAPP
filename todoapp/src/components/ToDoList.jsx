@@ -7,7 +7,7 @@ function ToDoList({list,setList})
     
     function handleDelete(index)
     {
-        console.log("hittt")
+       
         const newList=list.filter((item,newindex)=>{
             if(index!=newindex)
             {
@@ -18,6 +18,21 @@ function ToDoList({list,setList})
         setList(newList)
     }
 
+
+    function handleEdit(value,index)
+    {
+          
+        const newList=list.map((item,newindex)=>{
+            if(index==newindex)
+            {
+                return value;
+            }
+            else return item;
+            
+        })
+        setList(newList)
+
+    }
  
  
  
@@ -28,7 +43,7 @@ function ToDoList({list,setList})
             {
                 list.map((item,index)=>{
 
-                        return <ToDoItem item={item} index={index} handleDelete={handleDelete} />
+                        return <ToDoItem key={index} item={item} handleEdit={handleEdit} index={index} handleDelete={handleDelete} />
 
                 
                 })
