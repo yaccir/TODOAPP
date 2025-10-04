@@ -1,11 +1,12 @@
 import { useState } from "react";
+import ToDoList from "./components/ToDoList";
 
 export default function App()
 {
   const [typedText,setInputText]=useState("");
   const [input,setInput]=useState([]);
 
-  
+
 
   function handleChange(event)
   {
@@ -16,7 +17,7 @@ export default function App()
     return;
     }
       
-   if (input.some(item => item.toLowerCase().includes(typedText.toLowerCase()))) {
+   if (input.some(item => item.toLowerCase()==(typedText.toLowerCase()))) {
   alert("duplicate input");
   return;
 }
@@ -38,6 +39,7 @@ return(
       <input onChange={(e)=>{setInputText(e.target.value)}} value={typedText}  type="text" />
       <input type="submit" value={"Save"} />
     </form>
+    <ToDoList list={input} setList={setInput}/>
   </div>
 )
 }
