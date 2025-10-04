@@ -6,7 +6,15 @@ export default function App()
   const [typedText,setInputText]=useState("");
   
 
-    const [input,setInput] = useState([])
+    const [input,setInput] = useState(() => {
+    
+    return JSON.parse(localStorage.getItem("input") || "[]");
+  });
+
+  useEffect(() => {
+
+    localStorage.setItem("input", JSON.stringify(input));
+  }, [input]);
 
 
 
