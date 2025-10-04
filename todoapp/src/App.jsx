@@ -1,4 +1,43 @@
+import { useState } from "react";
+
 export default function App()
 {
+  const [typedText,setInputText]=useState("");
+  const [input,setInput]=useState([]);
 
+  
+
+  function handleChange(event)
+  {
+    event.preventDefault();
+    if(typedText.trim()==="")
+    {
+      alert("blank input")
+    return;
+    }
+      
+   if (input.some(item => item.toLowerCase().includes(typedText.toLowerCase()))) {
+  alert("duplicate input");
+  return;
+}
+    
+       setInput([...input,typedText])
+
+         setInputText("");
+
+   
+  }
+  
+  
+
+
+
+return(
+  <div>
+    <form action="" onSubmit={handleChange}>
+      <input onChange={(e)=>{setInputText(e.target.value)}} value={typedText}  type="text" />
+      <input type="submit" value={"Save"} />
+    </form>
+  </div>
+)
 }
