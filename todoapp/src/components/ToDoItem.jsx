@@ -1,3 +1,5 @@
+
+import "../components/ToDoItem.css"
 import { useEffect, useState } from "react"
 
 export default function ToDoItem( { item,index,handleDelete,handleEdit})
@@ -22,15 +24,20 @@ function handlesave()
 
     return(
 
-<div>
+<div className="todoitemcontainer">
 
-{editedinput==true&& <> <input type="text" onChange={(e)=>setnewtyped(e.target.value)} value={newtyped}  placeholder={item}/> 
-<button onClick={handlesave}>Save</button></>  }
+{editedinput==true&& <> <input type="text" className="inputedit-text0" onChange={(e)=>setnewtyped(e.target.value)} value={newtyped}  placeholder={item}/> 
+<button className="button-all" onClick={handlesave}>Save</button></>  }
 
-{editedinput==false && <><p  onClick={()=>{setFlag(!flag)}} style={{textDecoration:flag?"line-through":"none"}} >{item}</p> <button onClick={()=>{ setEditedinput(true)}}>edit</button></>}
+{editedinput==false && <><p className="input-text" 
+ onClick={()=>{setFlag(!flag)}} 
+ style={{textDecoration:flag?"line-through":"none",
+     color: flag ? "red" : "black"}}
+  >{item}</p>
+ <button className="button-all" onClick={()=>{ setEditedinput(true)}}>Edit</button></>}
 
 
-<button onClick={()=>{handleDelete(index)}}>delete</button>
+<button className="button-del" onClick={()=>{handleDelete(index)}}>Delete</button>
 </div>
 
     )

@@ -1,0 +1,40 @@
+
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.inputedit-text
+{
+    width: 555px;
+    padding-top: 3px;
+    height:2rem;
+    align-self: center;
+   border: 2px solid rgb(19, 38, 207);
+   color: rgb(0, 0, 0);
+   background:transparent;
+   font-size: 1.1rem;
+   padding-left: 9px;
+}
+.inputedit-text:hover{
+    
+     transform: scale(1.012);
+}
+
+.savebutton0
+{
+    background-color: rgb(23, 23, 243);
+    color: white;
+    width: 7rem;
+    height: 2rem;
+    font-size: 1.1rem;
+    margin: 10px;
+    cursor: pointer;
+    align-self: center;
+}
+
+.savebutton0:hover{
+    background-color: rgb(50, 185, 80);
+    transform: scale(1.05);
+}

@@ -1,0 +1,64 @@
+.todoitemcontainer{
+    display: flex;
+}
+
+.button-all
+{
+    background-color: rgb(23, 23, 243);
+    color: white;
+    width: 5rem;
+    height: 2rem;
+    font-size: 1.1rem;
+    margin: 10px;
+    cursor: pointer;
+}
+.button-all:hover{
+    background-color: rgb(50, 185, 80);
+    transform: scale(1.05);
+}
+.button-del
+{
+    background-color: rgb(202, 24, 24);
+    color: white;
+    width: 5rem;
+    height: 2rem;
+    font-size: 1.1rem;
+    margin: 10px;
+    cursor: pointer;
+}
+.button-del:hover{
+    background-color: red;
+     transform: scale(1.05);
+}
+
+.input-text
+{
+    width: 500px;
+    padding-top: 3px;
+    height:2rem;
+    align-self: center;
+    background-color: aquamarine;
+    padding-left: 9px;
+    cursor: pointer;
+}
+.input-text:hover{
+    
+     transform: scale(1.012);
+}
+.inputedit-text0
+{
+    width: 500px;
+    padding-top: 3px;
+    height:2rem;
+    align-self: center;
+   border: 2px solid rgb(83, 39, 70);
+   color: rgb(0, 0, 0);
+   background:transparent;
+   font-size: 1.1rem;
+   padding-left: 9px;
+;
+}
+.inputedit-text0:hover{
+    
+     transform: scale(1.012);
+}
